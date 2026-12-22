@@ -71,8 +71,3 @@ $ cat belief.txt
 | 네트워크관리사 2급 | 2025.07 |
 | 리눅스마스터 2급 | 2025.07 |
 
-<br>
-
-## 📫 Contact
-
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:kyungsun.pp@gmail.com)
